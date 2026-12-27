@@ -1,13 +1,14 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
-  "name": "money.plan4/plan4-mcp",
-  "description": "Remote financial & market data MCP server: US & B3 equities, S&P 500, Ibovespa, crypto, FX, BCB macro indicators, and official institutional research.",
-  "version": "1.0.0",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.marlonsouza/plan4-mcp",
+  "title": "Plan4.Money Financial & Market Data MCP",
+  "description": "Global financial & market data MCP: equities, S&P 500, crypto, FX, quant charts & macro data.",
   "websiteUrl": "https://plan4.money/mcp",
   "repository": {
     "url": "https://github.com/marlonsouza/plan4-mcp",
     "source": "github"
   },
+  "version": "1.0.0",
   "remotes": [
     {
       "type": "streamable-http",

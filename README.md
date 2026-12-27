@@ -1,6 +1,6 @@
 # Plan4.Money Remote MCP Server
 
-Remote **Model Context Protocol (MCP)** server providing financial & market data, universal OHLCV charts & quant metrics, crypto market breadth, official Brazilian Central Bank (BCB) macro indicators, FX reference rates, and curated financial research directly inside **Cursor**, **Claude Code**, **Antigravity**, and **VS Code**.
+Remote **Model Context Protocol (MCP)** server providing global financial & market data, universal OHLCV charts & quant metrics, crypto market breadth, central bank macro & FX reference rates, and official institutional financial research directly inside **Cursor**, **Claude Code**, **Antigravity**, and **VS Code**.
 
 - **Endpoint:** `https://mcp.plan4.money/mcp` (JSON-RPC 2.0 over HTTP)
 - **Portal & API Key:** https://plan4.money/mcp
@@ -10,12 +10,12 @@ Remote **Model Context Protocol (MCP)** server providing financial & market data
 
 | Tool | Category | Description |
 | :--- | :--- | :--- |
-| `get_asset_chart_history` | Charts & Quant | Daily OHLCV history & quant metrics for S&P 500, Ibovespa, Nasdaq, US & B3 stocks (`NVDA`, `AAPL`, `PETR4`, `VALE3`), Gold, Oil, FX, Crypto, and BCB macro series. |
-| `get_crypto_market` | Crypto Market | Current BTC, ETH, SOL, BNB, XRP, ADA prices in USD & BRL, 24h change, intraday amplitude, volume, and market breadth. |
-| `get_market_quotes` | FX & Macro (BCB) | ECB/BCB reference FX rates (`USD/BRL`, `EUR/BRL`, `GBP/BRL`) plus official Banco Central do Brasil Selic target rate (annual, monthly & daily equivalents). |
+| `get_asset_chart_history` | Charts & Quant | Daily OHLCV history & quant metrics for global indices (S&P 500, Nasdaq, Dow Jones, FTSE, DAX, Nikkei), equities (`NVDA`, `AAPL`, `MSFT`), Gold, Oil, FX, Crypto, and macro series. |
+| `get_crypto_market` | Crypto Market | Current BTC, ETH, SOL, BNB, XRP, ADA prices, 24h change, intraday amplitude, volume, and market breadth. |
+| `get_market_quotes` | FX & Macro | Central bank reference FX rates and macro policy rate indicators. |
 | `search_financial_web` | Financial News | Live search restricted to financial markets, macroeconomics, central banks, earnings, and crypto headlines. |
-| `fetch_financial_page` | Official & Public Reader | Extracts clean text from official/public institutional sources (`SEC`, `Fed`, `FRED`, `US Treasury`, `BLS`, `BEA`, `ECB`, `BIS`, `IMF`, `BCB`, `CVM`, `IBGE`, `ANBIMA`, `B3`, `DeFiLlama`, `Plan4.Money`). |
-| `get_news` & `get_market_rates` | Portal Intelligence | Structured 24h financial news feeds and market rates from Plan4.Money (Global) and Quero.Money (Brazil). |
+| `fetch_financial_page` | Official & Public Reader | Extracts clean text from official/public institutional sources (`SEC`, `Fed`, `FRED`, `US Treasury`, `BLS`, `BEA`, `EIA`, `ECB`, `BIS`, `IMF`, `World Bank`, `DeFiLlama`, `Plan4.Money`). |
+| `get_news` & `get_market_rates` | Portal Intelligence | Structured 24h global financial news feeds and market rates from Plan4.Money. |
 
 ## Quick Setup (Cursor / Claude Code / Antigravity / VS Code)
 
