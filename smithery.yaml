@@ -1,0 +1,18 @@
+name: plan4-mcp
+displayName: Plan4.Money Financial & Market Data MCP
+description: Remote MCP server for US & B3 stocks, S&P 500, Ibovespa, crypto, FX, Brazilian Central Bank (BCB) macro indicators, and official financial research.
+homepage: https://plan4.money/mcp
+startCommand:
+  type: http
+  url: https://mcp.plan4.money/mcp
+  configSchema:
+    type: object
+    required:
+      - apiKey
+    properties:
+      apiKey:
+        type: string
+        title: Plan4.Money API Key
+        description: API key delivered after subscribing to Plan4 Pro at https://plan4.money/mcp
+  headers:
+    Authorization: "Bearer {{config.apiKey}}"
